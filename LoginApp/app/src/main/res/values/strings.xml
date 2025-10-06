@@ -1,0 +1,11 @@
+<resources>
+    <string name="app_name">LoginApp</string>
+    <string name="bem_vindo">Bem-vindo</string>
+    <string name="mensagem_preenchimento_login">Preencha o seu usuário e senha para fazer login.</string>
+    <string name="username">Usuário:</string>
+    <string name="password">Senha:</string>
+    <string name="entrar">Entrar</string>
+    <string name="logout">Logout</string>
+    <string name="voltar">Voltar</string>
+    <string name="login_invalido">Login Inválido</string>
+</resources>

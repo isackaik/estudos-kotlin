@@ -1,0 +1,14 @@
+<resources>
+    <string name="app_name">MenuRestaurante</string>
+    <string name="quantidade_inicial">0</string>
+    <string name="valor_inicial_pao">2$</string>
+    <string name="quantidade">Quantidade:</string>
+    <string name="pao">Pão</string>
+    <string name="valor_inicial_chocolate">5$</string>
+    <string name="chocolate">Chocolate</string>
+    <string name="valor_inicial_cafe">1$</string>
+    <string name="cafe">Café</string>
+    <string name="realizar_pedido">Realizar Pedido</string>
+    <string name="preparando_pedido">A preparar o seu pedido...</string>
+    <string name="resumo">Resumo</string>
+</resources>

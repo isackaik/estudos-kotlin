@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">AppRelogio</string>
+    <string name="clock_initial_value">00</string>
+    <string name="nivel_da_bateria">Nível da bateria</string>
+</resources>
